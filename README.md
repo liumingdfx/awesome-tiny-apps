@@ -18,6 +18,12 @@
 | cd / autojump | [zoxide](https://github.com/ajeetdsouza/zoxide) | Rust 写的智能 cd，记住常用目录一键跳转，支持 PowerShell 等主流 shell（⭐41,316，2026-12-28） |
 | du | [dust](https://github.com/bootandy/dust) | Rust 写的 du 替代，树状直观看磁盘占用大头（⭐12,897，2026-12-28） |
 
+| Windows 桌面组件 | [WinRust](https://github.com/HuhDept/WinRust) | Rust 重写任务栏/文件管理器/搜索/任务管理器等桌面组件，Shell 内存约 46MB（项目测试口径）（⭐18,442，2026-12-28） |
+| 资源管理器 | [RustyFiles](https://github.com/gelenmedya/rustyfiles) | Rust 资源管理器替代，全链路异步，10 万文件文件夹约 0.1 秒打开（作者数据口径）（⭐24,838，2026-12-28） |
+| VS Code | [Winc](https://github.com/DEEIX-AI/Winc) | Rust 轻量代码编辑器，自研 CPUI，支持 LSP/Vim 模式，大文件优化（⭐7,605，2026-12-28） |
+| Stardock Fences | [PecoFence](https://github.com/DayuanJiang/PecoFence) | Rust 桌面整理工具，带命令行可让 AI 助手管理桌面布局（⭐2,287，2026-12-28） |
+| Blender（AI 场景） | [Sculta](https://github.com/wrong-nebula/sculta) | 给 AI/开发者调用的轻量 3D 建模引擎，命令行/MCP，原生版约 1.7MB（官方口径）（⭐40,818，2026-12-28） |
+
 ## Windows 小而美
 
 ### 网络
@@ -55,4 +61,4 @@
 
 欢迎提 Issue / PR 推荐项目，请附官方链接、内存占用口径和实际使用感受。
 
-> 最后更新：2026-12-28，已收录 14 个项目。
+> 最后更新：2026-12-28，已收录 19 个项目。
