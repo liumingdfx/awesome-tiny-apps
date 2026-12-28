@@ -14,6 +14,9 @@
 | 原项目 | 替代项目 | 说明 |
 |---|---|---|
 | grep | [ripgrep](https://github.com/BurntSushi/ripgrep) | Rust 写的递归正则搜索，尊重 .gitignore，快且省内存（⭐71k+） |
+| find | [fd](https://github.com/sharkdp/fd) | Rust 写的 find 替代，简单快速、并行遍历、尊重 .gitignore（⭐45,642，2026-12-28） |
+| cd / autojump | [zoxide](https://github.com/ajeetdsouza/zoxide) | Rust 写的智能 cd，记住常用目录一键跳转，支持 PowerShell 等主流 shell（⭐41,316，2026-12-28） |
+| du | [dust](https://github.com/bootandy/dust) | Rust 写的 du 替代，树状直观看磁盘占用大头（⭐12,897，2026-12-28） |
 
 ## Windows 小而美
 
@@ -25,9 +28,19 @@
 
 - Motty — 轻量开源 SSH 客户端，便携版可用（待补官方链接核实）
 
+### 效率
+
+- [QuickLook](https://github.com/QL-Win/QuickLook) — macOS 式空格预览文件（C#，⭐26,525，2026-12-28）
+
+### 音频
+
+- [EarTrumpet](https://github.com/File-New-Project/EarTrumpet) — 按应用调音量，替代原生音量合成器（C#，⭐11,796，2026-12-28）
+
 ## Android 小而美
 
-> 待收录：内存占用小、开源、有人用的安卓应用。
+- [Obtainium](https://github.com/ImranR98/Obtainium) — 直接从源头获取应用更新（Dart/Flutter，⭐23,190，2026-12-28）
+- [Aegis](https://github.com/beemdevelopment/Aegis) — 开源 2FA 验证器，替代 Google Authenticator（Java，⭐13,957，2026-12-28）
+- [NewPipe](https://github.com/TeamNewPipe/NewPipe) — YouTube 轻量前端，官方自述轻量口径（Java，⭐41,678，2026-12-28）
 
 ## 贡献
 
