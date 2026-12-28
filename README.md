@@ -26,7 +26,16 @@
 
 ### 终端 / SSH
 
-- Motty — 轻量开源 SSH 客户端，便携版可用（待补官方链接核实）
+- [Motty](https://github.com/t8y2/motty) — SSH/SFTP/端口转发/VNC/RDP 一体的原生客户端，Go 编写、无 WebView，便携版可用（⭐5,788，2026-12-28）
+
+### 文件 / 系统
+
+- [Arke](https://github.com/Koimsurai/Arke) — Rust + GPUI 的 Windows 文件管理器，GPU 渲染、单个小 exe；实测约 153MB（对比资源管理器约 379MB，本机实测口径）（⭐29,299，2026-12-28）
+- [Argus](https://github.com/Ray-lea/Argus) — Rust + GPUI 的 Windows 任务管理器，含历史曲线/温度功耗/SMART；实测约 146MB（本机实测口径）（⭐40,755，2026-12-28）
+
+### 邮箱
+
+- [MailX](https://github.com/GuqierMcl/MailX) — Rust + Tauri 本地优先邮件客户端，聚合多邮箱、本地存储无遥测，安装包 15–18MB、后台约 10MB（作者实测口径）（⭐969，2026-12-28）
 
 ### 效率
 
@@ -46,4 +55,4 @@
 
 欢迎提 Issue / PR 推荐项目，请附官方链接、内存占用口径和实际使用感受。
 
-> 最后更新：2026-12-28，已收录 11 个项目。
+> 最后更新：2026-12-28，已收录 14 个项目。
