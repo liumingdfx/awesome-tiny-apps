@@ -34,6 +34,9 @@
 
 - [Motty](https://github.com/t8y2/motty) — SSH/SFTP/端口转发/VNC/RDP 一体的原生客户端，Go 编写、无 WebView，便携版可用（⭐5,788，2026-12-28）
 
+- [Netcatty](https://github.com/binaricat/Netcatty) — Electron SSH 工作区，双栏 SFTP/会话恢复/插件，功能全但运行时较重（⭐8,325，2026-12-31）
+- [Pebrel](https://github.com/Kuddev/pebrel) — Rust + GPUI GPU 加速终端，SSH/SFTP + AI CLI 工作区，Win 安装包约 35MB（⭐4,227，2026-12-31）
+
 ### 文件 / 系统
 
 - [Arke](https://github.com/Koimsurai/Arke) — Rust + GPUI 的 Windows 文件管理器，GPU 渲染、单个小 exe；实测约 153MB（对比资源管理器约 379MB，本机实测口径）（⭐29,299，2026-12-28）
@@ -51,6 +54,13 @@
 
 - [EarTrumpet](https://github.com/File-New-Project/EarTrumpet) — 按应用调音量，替代原生音量合成器（C#，⭐11,796，2026-12-28）
 
+- [Smooth](https://github.com/fursonek/smooth) — Rust Win11 任务栏/开始菜单/Alt+Tab 替代，悬浮玻璃岛；2026-12-24 新项目，Alt+Tab 尚有已知问题（⭐13,688，2026-12-31）
+- [Win顺](https://github.com/LingCore/WinShun) — C++ 全局搜索 + 截图（⭐2,810，2026-12-31）
+- [Snow Shot](https://github.com/mg-chao/snow-shot) — C++/Rust 免费开源截图，滚动长截图/离线 OCR/贴图/录屏（⭐9,773，2026-12-31）
+- [STranslate](https://github.com/STranslate/STranslate) — C# 划词翻译 + OCR，即用即走（⭐9,061，2026-12-31）
+- [Catime](https://github.com/vladelaina/Catime) — C 时间管理/番茄钟（⭐5,086，2026-12-31）
+- [Magpie](https://github.com/yetone/magpie) — Go AI 供应商管理（⭐53,897，2026-12-31）
+
 ## Android 小而美
 
 - [Obtainium](https://github.com/ImranR98/Obtainium) — 直接从源头获取应用更新（Dart/Flutter，⭐23,190，2026-12-28）
@@ -61,4 +71,4 @@
 
 欢迎提 Issue / PR 推荐项目，请附官方链接、内存占用口径和实际使用感受。
 
-> 最后更新：2026-12-28，已收录 19 个项目。
+> 最后更新：2026-12-31，已收录 27 个项目。
